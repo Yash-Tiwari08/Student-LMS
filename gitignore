@@ -1,0 +1,5 @@
+node_modules/
+admin-config.json
+users.json
+notes.json
+.env
